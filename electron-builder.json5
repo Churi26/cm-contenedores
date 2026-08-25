@@ -1,0 +1,67 @@
+// @see - https://www.electron.build/configuration/configuration
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "com.cmcontenedores.desktop",
+  "asar": true,
+  "productName": "CM Contenedores",
+  "directories": {
+    "output": "release/${version}"
+  },
+  "files": [
+    "dist",
+    "dist-electron",
+    "!**/*.db",
+    "!**/*.db-*",
+    "!**/*.sqlite",
+    "!**/*.sqlite3",
+    "!**/*.bak",
+    "!electron/database/database.db",
+    "!electron/database/*.db",
+    "!electron/database/*.db-*",
+    "!electron/database/*.sqlite",
+    "!electron/database/*.sqlite3"
+  ],
+  "extraResources": [
+    {
+      "from": "build/icon.png",
+      "to": "build/icon.png"
+    }
+  ],
+  "mac": {
+    "target": [
+      "dmg"
+    ],
+    "artifactName": "${productName}-Mac-${version}-Installer.${ext}"
+  },
+  "win": {
+    "icon": "build/icon.ico",
+    "executableName": "CM Contenedores",
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "artifactName": "${productName}-Windows-${version}-Setup.${ext}"
+  },
+  "nsis": {
+    "installerIcon": "build/icon.ico",
+    "uninstallerIcon": "build/icon.ico",
+    "shortcutName": "CM Contenedores",
+    "uninstallDisplayName": "CM Contenedores",
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "deleteAppDataOnUninstall": false
+  },
+  "linux": {
+    "target": [
+      "AppImage"
+    ],
+    "artifactName": "${productName}-Linux-${version}.${ext}"
+  }
+}
