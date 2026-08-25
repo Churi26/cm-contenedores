@@ -16,6 +16,32 @@ Proyecto desarrollado a partir de requerimientos reales y completado hasta una v
 - Registro de materiales transportados y su tipo.
 - Reporte semanal y exportación a Excel.
 
+## Capturas
+
+### Dashboard
+
+Resumen visual del estado de los contenedores y los alquileres activos.
+
+![Dashboard de CM Contenedores](docs/screenshots/dashboard.png)
+
+### Contenedores y alquileres
+
+Listado operativo con estados de disponibilidad, vencimientos y acciones principales.
+
+![Listado de contenedores y alquileres](docs/screenshots/contenedores-alquileres.png)
+
+### Detalle de alquiler
+
+Vista consolidada de un alquiler de demostración y sus condiciones.
+
+![Detalle de un alquiler](docs/screenshots/detalle-alquiler.png)
+
+### Alertas
+
+Seguimiento de alquileres vencidos que requieren atención.
+
+![Alertas de vencimiento](docs/screenshots/alertas.png)
+
 ## Tecnologías
 
 - Electron
@@ -56,10 +82,3 @@ El comando valida TypeScript, genera el frontend con Vite y empaqueta la aplicac
 - `electron/ipc/`: integración segura entre renderer y proceso principal.
 - `public/`: recursos visuales de la aplicación.
 - `build/`: iconos utilizados por Electron Builder.
-
-## Capturas
-
-Sección preparada para incorporar capturas de la versión de portfolio.
-
-<!-- Agregar aquí capturas sin datos reales de clientes. -->
-
